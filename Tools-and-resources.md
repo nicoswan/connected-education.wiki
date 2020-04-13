@@ -12,6 +12,7 @@
    1. [Free Course  - Introduction to Flutter Development Using Dart](https://www.appbrewery.co/courses/enrolled/851555) 
    2. [Material widget docs](https://api.flutter.dev/flutter/material/)    
    3. [jitsi_meet pub dependency ](https://pub.dev/packages/jitsi_meet#-example-tab-)
+   4. [Flutter layout cheat sheet](https://medium.com/flutter-community/flutter-layout-cheat-sheet-5363348d037e)
 2. Insperaional apps
    *  [HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything)
    *  [Tutor.com  ios app](https://apps.apple.com/us/app/tutor-com/id382913089) [Android app](https://play.google.com/store/apps/details?id=com.tutor.to.go.android)
