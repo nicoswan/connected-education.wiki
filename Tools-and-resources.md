@@ -1,6 +1,7 @@
 # Applications 
-1. Adobe XD
-2. Andriod Studio
+1. [Adobe XD](https://www.adobe.com/africa/products/xd.html)
+2. [Android studio](https://developer.android.com/studio/)
+3. [Rive is a real-time interactive design tool ](https://rive.app)
 
 # Architecture 
 1. [Video conferencing back-end - Jitsi.org](https://github.com/jitsi/jitsi-meet)
