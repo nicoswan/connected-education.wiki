@@ -2,6 +2,7 @@
 1. [Adobe XD](https://www.adobe.com/africa/products/xd.html)
 2. [Android studio](https://developer.android.com/studio/)
 3. [Rive is a real-time interactive design tool ](https://rive.app)
+4. [Draw.io - Diagram drawing app](https://app.diagrams.net/)
 
 # Architecture 
 1. [Video conferencing back-end - Jitsi.org](https://github.com/jitsi/jitsi-meet)
