@@ -10,6 +10,15 @@
    1. [Free Course  - Introduction to Flutter Development Using Dart](https://www.appbrewery.co/courses/enrolled/851555) 
    2. [Material widget docs](https://api.flutter.dev/flutter/material/)    
    3. [jitsi_meet pub dependency ](https://pub.dev/packages/jitsi_meet#-example-tab-)
+2. Insperaional apps
+   *  [HistoryOfEverything](https://github.com/2d-inc/HistoryOfEverything)
+   *  [Tutor.com  ios app](https://apps.apple.com/us/app/tutor-com/id382913089) [Android app](https://play.google.com/store/apps/details?id=com.tutor.to.go.android)
+
+   
+
+# Similar sites and concepts
+* https://www.tutor.com/
+* http://matriclive.com/
 
 # Graphics 
 1. [Free images and icons - icons8.com](https://icons8.com/ouch)
