@@ -28,3 +28,6 @@
 2. [Free images - freepik.com](https://www.freepik.com/)
 
 # Special thanks
+
+# Other Articles 
+* [Zero-rating data for education platfroms in South-Africa](http://www.digitalclassroom.co.za/digitalclassroom/zero-rating.)
