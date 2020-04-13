@@ -30,4 +30,4 @@
 # Special thanks
 
 # Other Articles 
-* [Zero-rating data for education platfroms in South-Africa](http://www.digitalclassroom.co.za/digitalclassroom/zero-rating.)
+* [Zero-rating data for education platforms in South-Africa](http://www.digitalclassroom.co.za/digitalclassroom/zero-rating.)
