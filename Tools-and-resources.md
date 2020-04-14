@@ -26,6 +26,7 @@
 # Graphics 
 1. [Free images and icons - icons8.com](https://icons8.com/ouch)
 2. [Free images - freepik.com](https://www.freepik.com/)
+3. [Material palette for Icons and colors](https://www.materialpalette.com/)
 
 # Special thanks
 
